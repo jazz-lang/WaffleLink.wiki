@@ -10,7 +10,7 @@ When the byte code compiles, it is an SSA. When bytecode is emitted then it's ti
 - Constant folding (W.I.P)
 - CSE (W.I.P)
 
-But it's important to mention another thing: Before every optimizations register allocation is executed on SSA bytecode representation. Current register allocation algorithm is graph coloring which is slow and complex, but does it's job really nicely. In future Waffle may include linear scan algorithm included for fast compilation times.
+But it's important to mention another thing: Before every optimizations register allocation is executed on SSA bytecode representation. Current register allocation algorithm is graph coloring which is slow and complex, but does it's job really nicely. In future Waffle may include linear scan algorithm for fast compilation times.
 
 ## Execution pipeline
 Waffle supports a multi-tiered architecture - one which utilizes an interpreter for very fast startup, fast processes scheduler, parallel JIT workers to generate optimized code, and GC which you have chosen. 
